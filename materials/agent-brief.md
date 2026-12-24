@@ -60,7 +60,7 @@ paragraph, or drop a component to fit.
 - Contested or missing evidence: teach the disagreement; never resolve what the literature has not.
   Vendor claims (Databricks' own benchmarks, survey figures quoted by Databricks authors) are taught as claims and named as such.
 - Citations in the exact form of the map's appendix; anything marked REPORTED is "reported" on the page.
-- NEVER "draw" or "draws"; say the mechanism ("decided by row order", "arbitrary", "a
+- Describe chance in plain words; say the mechanism ("decided by row order", "arbitrary", "a
   random draw"). A verbatim quoted title in curly quotes is the only exception.
 - Default to English words; no Chinese on these pages.
 - Titles, widget ids and class names must not collide with siblings: do not use the h1 or title "The lakehouse engine", "Lakehouse and the modern stack", "File and table formats", "Why a warehouse", "The warehouse in the AI era"; do not invent new CSS classes or widget ids (use only classes present in the template pages); figure ids and classes use only your page prefix.
